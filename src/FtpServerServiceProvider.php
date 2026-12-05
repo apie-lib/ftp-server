@@ -31,9 +31,9 @@ class FtpServerServiceProvider extends ServiceProvider
         \Apie\ServiceProviderGenerator\TagMap::register(
             $this->app,
             \Apie\FtpServer\FtpServerCommand::class,
-            array(
-              0 =>
-              array(
+            array (
+              0 => 
+              array (
                 'name' => 'console.command',
               ),
             )
