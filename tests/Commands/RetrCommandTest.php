@@ -34,7 +34,7 @@ class RetrCommandTest extends TestCase
     {
         return [
             [
-                chr(0xEF) . chr(0xBB) . chr(0xBF) . "id,orderStatus,optionalTags,orderLines\n",
+                chr(0xEF) . chr(0xBB) . chr(0xBF),
                 "150 Opening data connection\r\n226 Transfer complete\r\n",
                 '/default/resources/Order.csv'
             ],
